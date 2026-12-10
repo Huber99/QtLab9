@@ -1,0 +1,45 @@
+# Visual Studio 
+.vs/ 
+*.user 
+*.suo 
+*.sln.docstates 
+*.VC.db 
+*.VC.opendb 
+ 
+# Сборка 
+build/ 
+debug/ 
+release/ 
+x64/ 
+Debug/ 
+Release/ 
+*.exe 
+*.dll 
+*.so 
+*.dylib 
+*.obj 
+*.o 
+*.pdb 
+*.ilk 
+*.exp 
+*.lib 
+*.log 
+ 
+# Qt / moc / qrc / ui 
+moc_* 
+qrc_* 
+ui_* 
+*.moc 
+ 
+# Qt VS Tools 
+*.pro.user 
+.qmake.stash 
+Makefile* 
+*.Debug 
+*.Release 
+ 
+# Прочее 
+*.tmp 
+*.bak 
+.DS_Store 
+Thumbs.db
