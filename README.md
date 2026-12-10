@@ -57,7 +57,7 @@ auto *worker = new FileParser();   // БЕЗ родителя!
 auto *thread = new QThread(this);  // QThread живёт в GUI-потоке
 worker->moveToThread(thread);      // перенос привязки worker в рабочий поток
 thread->start();                   // у рабочего потока появляется цикл событий
-
+```
 4. Типы соединений между потоками.
 
 Тип	Где выполняется слот	Особенности
@@ -67,7 +67,6 @@ Qt::QueuedConnection	в потоке получателя, через его ц�
 Qt::BlockingQueuedConnection	в потоке получателя, отправитель ждёт	удобно для «спросить и дождаться»; deadlock, если потоки совпадают
 
 Структура проекта
-text
 FileParserDemo/
 ├── .gitignore
 ├── README.md
